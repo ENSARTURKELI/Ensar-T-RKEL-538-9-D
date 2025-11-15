@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>II. İnönü Savaşı</title>
+    <meta name="description" content="II. İnönü Savaşı hakkında tarih, gelişim, sonuçlar ve kaynakça.">
+    <style>
+        /* Genel stil */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            margin: 0;
+            background-color: #f0f2f5;
+            color: #222;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(to right, #34495e, #2c3e50);
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+        .lead {
+            font-style: italic;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+
+        /* Main content */
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .intro-section {
+            background-color: #dff9fb;
+            padding: 20px;
+            border-left: 6px solid #22a6b3;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        /* Section styling */
+        section {
+            background-color: #ffffff;
+            padding: 25px 20px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .colored {
+            background-color: #f1f5f8;
+            border-left: 6px solid #2980b9;
+        }
+
+        /* Section headings */
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        /* Lists and links */
+        ul {
+            margin-left: 20px;
+        }
+        a {
+            color: #2980b9;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px 10px;
+            background-color: #34495e;
+            color: #fff;
+            font-size: 14px;
+            margin-top: 30px;
+            border-top: 4px solid #22a6b3;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>II. İnönü Savaşı</h1>
+        <p class="lead">23 Mart – 1 Nisan 1921 | Türk Kurtuluş Savaşı</p>
+    </header>
+
+    <main>
+        <section class="intro-section">
+            <p>II. İnönü Savaşı, Türk Kurtuluş Savaşı’nın dönüm noktalarından biridir. Düzenli ordunun gücünü kanıtladığı ve TBMM’nin otoritesini artırdığı bir çatışmadır.</p>
+        </section>
+
+        <section class="colored">
+            <h2>Savaşın Çıkış Nedenleri</h2>
+            <ul>
+                <li>Yunanistan’ın Batı Cephesi’nde kesin sonuç alma isteği.</li>
+                <li>İtilaf Devletleri’nin baskısı ve TBMM’yi zayıflatma hedefi.</li>
+                <li>Anadolu’daki iç karışıklıklar Yunan saldırısını cesaretlendirdi.</li>
+                <li>TBMM’nin meşruiyetini sarsmak amacıyla saldırı planları yapıldı.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Savaşın Gelişimi</h2>
+            <p>Yunan ordusu Ankara’yı ele geçirmek ve TBMM’yi dağıtmak amacıyla Eskişehir yönünden saldırıya geçti. Türk ordusu, İnönü mevzilerinde kararlı bir savunma yaptı. Metristepe çevresindeki çatışmaların ardından Türk birliklerinin karşı taarruzları etkili oldu ve Yunan ordusu geri çekildi.</p>
+        </section>
+
+        <section class="colored">
+            <h2>Savaşın Sonuçları</h2>
+            <ul>
+                <li>TBMM’nin otoritesi ve saygınlığı arttı.</li>
+                <li>Düzenli ordunun gücü ve moral düzeyi yükseldi.</li>
+                <li>Sovyet Rusya ile ilişkiler gelişti, Moskova Antlaşması imzalandı.</li>
+                <li>İtilaf Devletleri TBMM’yi diplomatik olarak dikkate aldı.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Tarihteki Önemi</h2>
+            <p>II. İnönü Savaşı, Türk ordusunun düzenli ve disiplinli bir yapı kazandığını kanıtlayan ilk büyük zaferlerden biridir. Kurtuluş Savaşı’nın moralini ve güvenini artırmıştır.</p>
+        </section>
+
+        <section class="colored">
+            <h2>Kaynakça</h2>
+            <ul>
+                <li><a href="https://tr.wikipedia.org/wiki/%C4%B0kinci_%C4%B0n%C3%B6n%C3%BC_Muharebesi" target="_blank">Vikipedi – İkinci İnönü Muharebesi</a></li>
+                <li><a href="https://dergipark.org.tr/tr/pub/aamd/issue/54980/753949" target="_blank">Atatürk Araştırma Merkezi Dergisi</a></li>
+                <li><a href="https://ataturkansiklopedisi.gov.tr/detay/748/%C4%B0n%C3%B6n%C3%BC-Muharebeleri" target="_blank">Atatürk Ansiklopedisi – İnönü Muharebeleri</a></li>
+                <li><a href="https://www.msb.gov.tr/content/upload/docs/askeritariharsiv/atbd_92.pdf" target="_blank">MSB – Askeri Tarih Belgeleri (PDF)</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Hazırlayan: Ensar Türkeli/538/9D | Kaynaklar yukarıdadır.</p>
+    </footer>
+</body>
+</html>
